@@ -1,1 +1,20 @@
 # Products
+
+# User stories
+## External client: (Not in the bar)
+As an external client I want to order a coffee and have it be **ready in 30 minutes** so that I can pick it up when I get there.
+As an external client I want to order two cappuccinos, one of them with lactose free milk and the other with normal milk and have them ready **as soon as possible**.
+
+## Local client: (At a table)
+As a local client I want to order a coffee, **instantly pay with Payconic**, and have it **arrive at my table without having to know which table I am on.**
+As a local client I want to order A smoked salmon toast, **pay with cash later** and have it arrive at my table without having to know which table I am on.
+
+## Admin: (The owner of the bar)
+As an admin I want to see which products are currently visible.
+As an admin I want to change the availability of a product to update the visibility for clients.
+As an admin I want to remove products that wont be available anymore.
+As an admin I want to add products.
+As an admin I want to edit a product.
+As an admin I want to see all products, including unavailable ones.
+
+
