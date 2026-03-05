@@ -25,6 +25,8 @@ As an admin I want to add products.
 
 As an admin I want to edit a product.
 
+As an admin I want to specify which allergens a product contains because I don' want my customers to die.
+
 As an admin I want to see all products, including unavailable ones.
 
 
