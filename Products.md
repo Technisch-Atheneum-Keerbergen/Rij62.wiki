@@ -12,6 +12,7 @@ As a local client I want to order a coffee, **instantly pay with Payconic**, and
 
 As a local client I want to order A smoked salmon toast, **pay with cash later** and have it arrive at my table without having to know which table I am on.
 
+As a local client I want see which allergens a product contains because I don't want to die.
 
 ## Admin: (The owner of the bar)
 As an admin I want to see which products are currently visible.
