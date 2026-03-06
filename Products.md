@@ -25,8 +25,12 @@ As an admin I want to add products.
 
 As an admin I want to edit a product.
 
+As an admin I want to modify the BTW of products
+
 As an admin I want to specify which allergens a product contains because I don't want my customers to die.
 
 As an admin I want to see all products, including unavailable ones.
+
+As an admin I want to be able to show a different menu on weekdays.
 
 
