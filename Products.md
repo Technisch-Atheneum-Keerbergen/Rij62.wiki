@@ -83,7 +83,7 @@ Replace the product with `id` with the one given in the body
 NOCONTENT
 ```
 
-## `POST /products/{id}`
+## `POST /products`
 ```
 {
     "Title": { "EN": "The best food", "NL": "Het beste eten" },
