@@ -77,10 +77,27 @@ Get all the products
     "CategoryId": 0,
 }
 ```
-Replace or create the product with `id` with the one given in the body
+Replace the product with `id` with the one given in the body
 ### response
 ```
-OK
+NOCONTENT
+```
+
+## `POST /products/{id}`
+```
+{
+    "Title": { "EN": "The best food", "NL": "Het beste eten" },
+    "Price": 1,
+    "Stock": 1,
+    "IsAvailible": true,
+    "ImgURL": "https://rij62.be/assets/products/bestfood.png",
+    "CategoryId": 0,
+}
+```
+Creates a new product.
+### response
+```
+CREATED
 ```
 
 ## `DELETE /products/{id}`
