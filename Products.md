@@ -38,9 +38,9 @@ As an admin I want to be able to show a different menu on weekdays.
 
 # API
 
-`GET /products`
+### `GET /products`
 Get all the products
-## response
+### response
 ```
 [
    {
@@ -66,7 +66,7 @@ Get all the products
 ]
 ```
 
-`PUT /products/{id}`
+## `PUT /products/{id}`
 ```
 {
     "Id": 2,
@@ -79,14 +79,14 @@ Get all the products
 }
 ```
 Update the product with id
-## response
+### response
 ```
 OK
 ```
 
-`DELETE /products/{id}`
+## `DELETE /products/{id}`
 Delete the product with id
-## response
+### response
 ```
 OK
 ```
