@@ -69,7 +69,6 @@ Get all the products
 ## `PUT /products/{id}`
 ```
 {
-    "Id": 2,
     "Title": { "EN": "The best food", "NL": "Het beste eten" },
     "Price": 1,
     "Stock": 1,
@@ -78,7 +77,7 @@ Get all the products
     "CategoryId": 0,
 }
 ```
-Update the product with id
+Replace or create the product with `id` with the one given in the body
 ### response
 ```
 OK
