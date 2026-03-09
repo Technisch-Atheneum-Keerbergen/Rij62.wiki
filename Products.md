@@ -40,6 +40,7 @@ As an admin I want to be able to show a different menu on weekdays.
 
 `GET /products`
 Get all the products
+## response
 ```
 [
    {
@@ -63,6 +64,31 @@ Get all the products
       
    }
 ]
+```
+
+`PUT /products/{id}`
+```
+{
+    "Id": 2,
+    "Title": { "EN": "The best food", "NL": "Het beste eten" },
+    "Price": 1,
+    "Stock": 1,
+    "IsAvailible": true,
+    "ImgURL": "https://rij62.be/assets/products/bestfood.png",
+    "CategoryId": 0,
+}
+```
+Update the product with id
+## response
+```
+OK
+```
+
+`DELETE /products/{id}`
+Delete the product with id
+## response
+```
+OK
 ```
 
 
