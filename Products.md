@@ -35,7 +35,7 @@ As an admin I want to be able to show a different menu on weekdays.
 
 # API
 
-`GET /products`
+`GET /api/products`
 Get all the products
 ```
 [
