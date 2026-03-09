@@ -32,11 +32,11 @@ Planned endpoints:
 
 | Method | Endpoint | Description |
 |------|------|------|
-| GET | `/tables` | Get all tables |
-| GET | `/tables/{id}` | Get a specific table |
-| POST | `/tables` | Create a new table |
-| DELETE | `/tables/{id}` | Delete a table |
-| GET | `/tables/{id}/qrcode` | Generate QR code for table |
+| GET | `/api/tables` | Get all tables |
+| GET | `/api/tables/{id}` | Get a specific table |
+| POST | `/api/tables` | Create a new table |
+| DELETE | `/api/tables/{id}` | Delete a table |
+| GET | `/api/tables/{id}/qrcode` | Generate QR code for table |
 
 ---
 
