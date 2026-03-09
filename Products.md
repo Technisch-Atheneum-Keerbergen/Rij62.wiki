@@ -33,4 +33,33 @@ As an admin I want to see all products, including unavailable ones.
 
 As an admin I want to be able to show a different menu on weekdays.
 
+# API
+
+`GET /products`
+Get all the products
+```
+[
+   {
+      "Id": 0,
+      "Title": { "EN": "Thing", "NL": "Ding" },
+      "Price": 802473,
+      "Stock": 5,
+      "IsAvailible": true,
+      "ImgURL": "https://rij62.be/assets/products/thing.png",
+      "CategoryId": 2,
+      
+   },
+   {
+      "Id": 2,
+      "Title": { "EN": "The best food", "NL": "Het beste eten" },
+      "Price": 1,
+      "Stock": 1,
+      "IsAvailible": true,
+      "ImgURL": "https://rij62.be/assets/products/bestfood.png",
+      "CategoryId": 0,
+      
+   }
+]
+```
+
 
