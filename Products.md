@@ -45,7 +45,7 @@ Get all the products
 [
    {
       "Id": 0,
-      "Title": { "EN": "Thing", "NL": "Ding" },
+      "Title": { "English": "Thing", "Dutch": "Ding" },
       "Price": 802473,
       "Stock": 5,
       "IsAvailible": true,
@@ -55,7 +55,7 @@ Get all the products
    },
    {
       "Id": 2,
-      "Title": { "EN": "The best food", "NL": "Het beste eten" },
+      "Title": { "English": "The best food", "Dutch": "Het beste eten" },
       "Price": 1,
       "Stock": 1,
       "IsAvailible": true,
@@ -69,7 +69,7 @@ Get all the products
 ## `PUT /products/{id}`
 ```
 {
-    "Title": { "EN": "The best food", "NL": "Het beste eten" },
+    "Title": { "English": "The best food", "Dutch": "Het beste eten" },
     "Price": 1,
     "Stock": 1,
     "IsAvailible": true,
@@ -86,7 +86,7 @@ NOCONTENT
 ## `POST /products`
 ```
 {
-    "Title": { "EN": "The best food", "NL": "Het beste eten" },
+    "Title": { "English": "The best food", "Dutch": "Het beste eten" },
     "Price": 1,
     "Stock": 1,
     "IsAvailible": true,
