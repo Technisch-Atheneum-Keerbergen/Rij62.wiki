@@ -42,7 +42,7 @@ As an admin I want to be able to show a different menu on weekdays.
 Get all the products
 ### response
 ```
-[
+OK [
    {
       "Id": 0,
       "Title": { "English": "Thing", "Dutch": "Ding" },
@@ -94,10 +94,10 @@ NOCONTENT
     "CategoryId": 0,
 }
 ```
-Creates a new product.
+Creates a new product and returns the Id of the created product.
 ### response
 ```
-CREATED
+OK 29
 ```
 
 ## `DELETE /products/{id}`
