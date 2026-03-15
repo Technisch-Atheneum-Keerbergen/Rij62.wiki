@@ -1,14 +1,14 @@
 
 # API
 
-## `GET /api/image/{id}.png`
+## `GET /api/image/{id}`
 Gets an image by name
 ### Response
 ```
 OK <image data>
 ```
 
-## `DELETE /api/image/{id}.png`
+## `DELETE /api/image/{id}`
 Deletes the image
 ### Response
 ```
