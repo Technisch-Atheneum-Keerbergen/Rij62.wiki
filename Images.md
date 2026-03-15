@@ -17,7 +17,8 @@ OK
 
 ## `POST /api/images`
 ```
-<image data>
+form
+image=<image_file>
 ```
 Upload an image
 ### Response
