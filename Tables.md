@@ -22,6 +22,7 @@ As an admin I want to **create a QR code and receive a PNG with the QR code and 
 
 # User
 As a user I want to scan the qr code on a table and get to the menu.
+
 As a user I want to know that I cannot scan a random code on a table.
 
 ---
