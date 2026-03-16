@@ -20,6 +20,10 @@ As an admin I want to **add new tables** so that I can make a QR code for the ne
 
 As an admin I want to **create a QR code and receive a PNG with the QR code and the table number** so that I can quickly see for which table a QR code is.
 
+# User
+As a user I want to scan the qr code on a table and get to the menu.
+As a user I want to know that I cannot scan a random code on a table.
+
 ---
 
 # API
