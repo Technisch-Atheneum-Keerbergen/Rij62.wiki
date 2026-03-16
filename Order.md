@@ -15,6 +15,13 @@ As a user I want to see the status of my order
 
 # API
 
+## Order status
+- `Pending` The order has just been placed
+- `InProgress` Work on the order has started
+- `Completed` Work on the order has finished. The order is ready to be picked up
+- `PickedUp` The order has been picked up by the user
+
+
 ## `POST /order`
 Create a new order and returns the order id
 ```
