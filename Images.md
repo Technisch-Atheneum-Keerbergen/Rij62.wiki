@@ -1,21 +1,21 @@
 
 # API
 
-## `GET /api/images/{id}`
+## `GET /api/image/{id}`
 Gets an image by name
 ### Response
 ```
 OK <image data>
 ```
 
-## `DELETE /api/images/{id}`
+## `DELETE /api/image/{id}`
 Deletes the image
 ### Response
 ```
 OK
 ```
 
-## `POST /api/images`
+## `POST /api/image`
 ```
 form
 image=<image_file>
