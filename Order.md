@@ -1,6 +1,12 @@
 # User stories
+
+## Admin
 As an admin I want to view previous orders and products.
+
+## User
 As a user I want to cancel an order that is not in progress.
+
+As a user I want to create an order after I have payed.
 
 
 # API
@@ -10,6 +16,10 @@ Create a new order and returns the order id
 ```
 {
    "tableNumber": 2,
+   "items": [
+        { "ProductId": 0 },
+        { "ProductId": 2 }
+    ]
 }
 ```
 ## Response
@@ -17,12 +27,47 @@ Create a new order and returns the order id
 OK 3
 ```
 
-## `GET /order?limit`
-Get <limit> orders sorted by pickup time.
+
+## `GET /order/<id>`
+Get an order
 ## Response
 ```
 OK {
  "tableNumber": 2,
- "status": 0,
+ "status": "InProgress"
+ "items": [
+   {
+      "productId": 0,
+      "price": 3,
+      "btw": 2,
+      "title": { "English": "Chicken", "Dutch": "Kip"},
+      "description": { "English": "The best chicken", "Dutch": "De beste kip" },
+   },
+   {
+      "productId": 2,
+      "price": 100,
+      "btw": 3,
+      "title": { "English": "Cappuccino", "Dutch": "Cappuccino"},
+      "description": { "English": "A type of coffee", "Dutch": "Een soort coffie" },
+   }  
+  ]
 }
 ```
+
+## `GET /order/<id>/status`
+Get the status of an order
+## Response
+```
+OK "Completed"
+```
+
+## `PUT /order/<id>/status`
+Set the status of an order
+```
+Completed
+```
+## Response
+```
+OK
+```
+
