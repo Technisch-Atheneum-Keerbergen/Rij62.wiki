@@ -3,10 +3,14 @@
 ## Admin
 As an admin I want to view previous orders and products.
 
+As an admin I want to click on an order to mark it as completed/in progress/picked up
+
 ## User
 As a user I want to cancel an order that is not in progress.
 
 As a user I want to create an order after I have payed.
+
+As a user I want to see the status of my order
 
 
 # API
