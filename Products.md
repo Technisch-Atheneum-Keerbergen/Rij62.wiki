@@ -38,43 +38,62 @@ As an admin I want to be able to show a different menu on weekdays.
 
 # API
 
-### `GET /products`
+### `GET /product`
 Get all the products
 ### response
 ```
 OK [
    {
-      "Id": 0,
-      "Title": { "English": "Thing", "Dutch": "Ding" },
-      "Price": 802473,
-      "Stock": 5,
-      "IsAvailible": true,
-      "ImgURL": "https://rij62.be/assets/products/thing.png",
-      "CategoryId": 2,
+      "id": 0,
+      "title": { "English": "Thing", "Dutch": "Ding" },
+      "price": 802473,
+      "btw": 5,
+      "stock": 5,
+      "isAvailible": true,
+      "imgURL": "https://rij62.be/assets/products/thing.png",
+      "categoryId": 2,
       
    },
    {
-      "Id": 2,
-      "Title": { "English": "The best food", "Dutch": "Het beste eten" },
-      "Price": 1,
-      "Stock": 1,
-      "IsAvailible": true,
-      "ImgURL": "https://rij62.be/assets/products/bestfood.png",
-      "CategoryId": 0,
+      "id": 2,
+      "title": { "English": "The best food", "Dutch": "Het beste eten" },
+      "price": 1,
+      "stock": 1,
+      "isAvailible": true,
+      "imgURL": "https://rij62.be/assets/products/bestfood.png",
+      "categoryId": 0,
       
    }
 ]
 ```
 
-## `PUT /products/{id}`
+## `GET /product/{id}`
+### response
+```
+OK
+{
+      "id": 2,
+      "title": { "English": "The best food", "Dutch": "Het beste eten" },
+      "price": 1,
+      "stock": 1,
+      "isAvailible": true,
+      "imgURL": "https://rij62.be/assets/products/bestfood.png",
+      "categoryId": 0,
+      
+}
+```
+
+
+## `PUT /product/{id}`
 ```
 {
-    "Title": { "English": "The best food", "Dutch": "Het beste eten" },
-    "Price": 1,
-    "Stock": 1,
-    "IsAvailible": true,
-    "ImgURL": "https://rij62.be/assets/products/bestfood.png",
-    "CategoryId": 0,
+    "title": { "English": "The best food", "Dutch": "Het beste eten" },
+    "price": 1,
+    "btw": 19,
+    "stock": 1,
+    "isAvailible": true,
+    "imgURL": "https://rij62.be/assets/products/bestfood.png",
+    "categoryId": 0,
 }
 ```
 Replace the product with `id` with the one given in the body
@@ -83,15 +102,16 @@ Replace the product with `id` with the one given in the body
 NOCONTENT
 ```
 
-## `POST /products`
+## `POST /product`
 ```
 {
-    "Title": { "English": "The best food", "Dutch": "Het beste eten" },
-    "Price": 1,
-    "Stock": 1,
-    "IsAvailible": true,
-    "ImgURL": "https://rij62.be/assets/products/bestfood.png",
-    "CategoryId": 0,
+    "title": { "English": "The best food", "Dutch": "Het beste eten" },
+    "price": 1,
+    "btw": 20,
+    "stock": 1,
+    "isAvailible": true,
+    "imgURL": "https://rij62.be/assets/products/bestfood.png",
+    "categoryId": 0,
 }
 ```
 Creates a new product and returns the Id of the created product.
@@ -100,7 +120,7 @@ Creates a new product and returns the Id of the created product.
 OK 29
 ```
 
-## `DELETE /products/{id}`
+## `DELETE /product/{id}`
 Delete the product with id
 ### response
 ```
