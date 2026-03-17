@@ -79,7 +79,7 @@ OK "Ready"
 ## `PUT /order/<id>/status`
 Set the status of an order
 ```
-Ready
+"Ready"
 ```
 ## Response
 ```
