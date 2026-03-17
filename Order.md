@@ -3,7 +3,7 @@
 ## Admin
 As an admin I want to view previous orders and products.
 
-As an admin I want to click on an order to mark it as completed/in progress/picked up
+As an admin I want to click on an order to mark it as ready/in progress/picked up
 
 ## User
 As a user I want to cancel an order that is not in progress.
@@ -18,7 +18,7 @@ As a user I want to see the status of my order
 ## Order status
 - `Pending` The order has just been placed
 - `InProgress` Work on the order has started
-- `Completed` Work on the order has finished. The order is ready to be picked up
+- `Ready` Work on the order has finished. The order is ready to be picked up
 - `PickedUp` The order has been picked up by the user
 
 
@@ -72,13 +72,13 @@ OK {
 Get the status of an order
 ## Response
 ```
-OK "Completed"
+OK "Ready"
 ```
 
 ## `PUT /order/<id>/status`
 Set the status of an order
 ```
-Completed
+Read
 ```
 ## Response
 ```
