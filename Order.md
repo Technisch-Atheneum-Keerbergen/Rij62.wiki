@@ -45,6 +45,7 @@ Get an order
 ## Response
 ```
 OK {
+ "id": 9,
  "createdTime": 3800498304, // unix timestamp
  "pickupTime": 38043087403, // unix timestamp
  "tableId": 2,
