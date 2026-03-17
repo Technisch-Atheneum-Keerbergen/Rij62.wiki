@@ -27,7 +27,7 @@ Create a new order and returns the order id
 ```
 {
    "tableNumber": 2,
-   "pickupTime": 3048038075, // unix timestamp
+   "pickupTime": 3048038075, // unix timestamp seconds
    "items": [
         { "ProductId": 0 },
         { "ProductId": 2 }
@@ -46,8 +46,8 @@ Get an order
 ```
 OK {
  "id": 9,
- "createdTime": 3800498304, // unix timestamp
- "pickupTime": 38043087403, // unix timestamp
+ "createdTime": 3800498304, // unix timestamp seconds
+ "pickupTime": 38043087403, // unix timestamp seconds
  "tableNumber": 2,
  "status": "InProgress"
  "items": [
