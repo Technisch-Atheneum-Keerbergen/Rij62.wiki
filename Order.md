@@ -26,7 +26,7 @@ As a user I want to see the status of my order
 Create a new order and returns the order id
 ```
 {
-   "tableNumber": 2,
+   "tableId": 2,
    "items": [
         { "ProductId": 0 },
         { "ProductId": 2 }
@@ -44,7 +44,7 @@ Get an order
 ## Response
 ```
 OK {
- "tableNumber": 2,
+ "tableId": 2,
  "status": "InProgress"
  "items": [
    {
