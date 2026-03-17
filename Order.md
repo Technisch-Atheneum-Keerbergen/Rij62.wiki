@@ -26,7 +26,7 @@ As a user I want to see the status of my order
 Create a new order and returns the order id
 ```
 {
-   "tableId": 2,
+   "tableNumber": 2,
    "pickupTime": 3048038075, // unix timestamp
    "items": [
         { "ProductId": 0 },
@@ -48,7 +48,7 @@ OK {
  "id": 9,
  "createdTime": 3800498304, // unix timestamp
  "pickupTime": 38043087403, // unix timestamp
- "tableId": 2,
+ "tableNumber": 2,
  "status": "InProgress"
  "items": [
    {
