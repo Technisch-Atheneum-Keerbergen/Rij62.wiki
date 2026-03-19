@@ -9,6 +9,6 @@
 ## Admin
 As an admin I want to log in with my google account and get access to the admin control page.
 
-## Android app user
-As an android app user I want to log in via google and get access to the admin control page.
+## App user
+As a user of the mobile app I want to log in via google and get access to the admin control page.
 
