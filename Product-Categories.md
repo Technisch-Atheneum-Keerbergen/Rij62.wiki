@@ -46,7 +46,7 @@ Replace the product category with `id` with the one given in the body
 NOCONTENT
 ```
 
-## `POST /cateogry`
+## `POST /category`
 ```
 {
       "name": { "English": "Spicy", "Dutch": "Pikant" },
