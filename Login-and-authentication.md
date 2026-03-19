@@ -3,6 +3,7 @@
 - Users don't want another password.
 - Google as a lot of recovery options if you forget your google password
 - A lot of security work has been done for us If we use an OAuth provider like google
+- Use Google Identity Services because of great support for mobile and security.
 
 # User stories
 ## Admin
