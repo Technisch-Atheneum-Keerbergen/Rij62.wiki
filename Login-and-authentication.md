@@ -17,5 +17,27 @@ As a user of the mobile app I want to log in via google and get access to the ad
 1. Svelte does api calls to google (client side)
 2. Svelte sends jwt token from google to api
 3. API validates JWT token via google api and returns an api key
-4. Svelte uses API key in requests to the API
+4. Svelte uses API key in requests to the API via `Authorization: Bearer <api key>` header
 5. After some time if the API key expires the API returns an error and svelte does step 1 again.  
+
+
+
+
+# API
+
+# POST `/api/auth/debug`
+
+
+# POST `/api/auth/google`
+
+## `POST /api/auth/debug`
+```
+{
+   "id": 3
+}
+```
+Log in as user <id>
+### Response
+```
+OK <jwt token>
+```
