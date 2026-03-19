@@ -52,14 +52,14 @@ OK {
  "status": "InProgress"
  "items": [
    {
-      "productId": 0,
+      "id": 930, // IMPORTANT: not the same as product id
       "price": 3,
       "btw": 2,
       "title": { "English": "Chicken", "Dutch": "Kip"},
       "description": { "English": "The best chicken", "Dutch": "De beste kip" },
    },
    {
-      "productId": 2,
+      "id": 930, // IMPORTANT: not the same as product id
       "price": 100,
       "btw": 3,
       "title": { "English": "Cappuccino", "Dutch": "Cappuccino"},
