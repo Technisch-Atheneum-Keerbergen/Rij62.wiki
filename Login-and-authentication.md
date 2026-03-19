@@ -4,8 +4,11 @@
 - Google as a lot of recovery options if you forget your google password
 - A lot of security work has been done for us If we use an OAuth provider like google
 
+
 # User stories
 ## Admin
 As an admin I want to log in with my google account and get access to the admin control page.
 
+## Android app user
+As an android app user I want to automatically be logged in via the android things.
 
