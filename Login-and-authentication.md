@@ -1,4 +1,4 @@
-# Motivation for oauth
+# Motivation external login
 - If we are going to use a password to log in we should probably also add a password reset button which requires significantly more work.
 - Users don't want another password.
 - Google as a lot of recovery options if you forget your google password
