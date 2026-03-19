@@ -10,5 +10,5 @@
 As an admin I want to log in with my google account and get access to the admin control page.
 
 ## Android app user
-As an android app user I want to automatically be logged in via the android things.
+As an android app user I want to log in via google without going through a web page
 
