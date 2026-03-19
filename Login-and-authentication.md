@@ -25,11 +25,6 @@ As a user of the mobile app I want to log in via google and get access to the ad
 
 # API
 
-# POST `/api/auth/debug`
-
-
-# POST `/api/auth/google`
-
 ## `POST /api/auth/debug`
 ```
 {
@@ -37,7 +32,11 @@ As a user of the mobile app I want to log in via google and get access to the ad
 }
 ```
 Log in as user <id>
+
+Use the obtained token in other requests using the `Authorization: Bearer <token>` header
 ### Response
 ```
-OK <jwt token>
+OK {
+  "token":"jiflejflsjefkl" // jwt token
+}
 ```
