@@ -4,6 +4,14 @@
 - Google as a lot of recovery options if you forget your google password
 - A lot of security work has been done for us If we use an OAuth provider like google
 
+# Current flow
+1. Svelte does api calls to google (client side)
+2. Svelte sends jwt token from google to api
+3. API validates JWT token via google api and returns an api key
+4. Svelte uses API key in requests to the API
+5. After some time if the API key expires the API returns an error and svelte does step 1 again.  
+
+
 
 # User stories
 ## Admin
