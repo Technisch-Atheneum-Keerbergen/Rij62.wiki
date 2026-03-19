@@ -40,3 +40,20 @@ OK {
   "token":"jiflejflsjefkl" // jwt token
 }
 ```
+
+
+## `POST /api/auth/google`
+```
+{
+   "token":"fekljslfejk" // token obtained from google api
+}
+```
+Log in as user <id>
+
+Use the obtained token in other requests using the `Authorization: Bearer <token>` header
+### Response
+```
+OK {
+  "token":"jiflejflsjefkl" // jwt token
+}
+```
