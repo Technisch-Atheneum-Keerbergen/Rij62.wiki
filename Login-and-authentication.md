@@ -20,7 +20,11 @@ As a user of the mobile app I want to log in via google and get access to the ad
 4. Svelte uses API key in requests to the API via `Authorization: Bearer <api key>` header
 5. After some time if the API key expires the API returns an error and svelte does step 1 again.  
 
-
+# Jwt Token
+The jwt token returned form the API (not google) contains the following claims
+- IsAdmin 
+- UserId
+- DisplayName
 
 
 # API
