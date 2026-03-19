@@ -41,7 +41,7 @@ OK 3
 
 
 ## `GET /order/<id>`
-Get an order
+Get an order (requires admin normal users should only be able to query the status of the order)
 ## Response
 ```
 OK {
