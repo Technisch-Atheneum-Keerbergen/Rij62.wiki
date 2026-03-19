@@ -4,15 +4,6 @@
 - Google as a lot of recovery options if you forget your google password
 - A lot of security work has been done for us If we use an OAuth provider like google
 
-# Flow
-1. Svelte does api calls to google (client side)
-2. Svelte sends jwt token from google to api
-3. API validates JWT token via google api and returns an api key
-4. Svelte uses API key in requests to the API
-5. After some time if the API key expires the API returns an error and svelte does step 1 again.  
-
-
-
 # User stories
 ## Admin
 As an admin I want to log in with my google account and get access to the admin control page.
@@ -20,3 +11,10 @@ As an admin I want to log in with my google account and get access to the admin 
 ## App user
 As a user of the mobile app I want to log in via google and get access to the admin control page.
 
+
+# Technical login Flow
+1. Svelte does api calls to google (client side)
+2. Svelte sends jwt token from google to api
+3. API validates JWT token via google api and returns an api key
+4. Svelte uses API key in requests to the API
+5. After some time if the API key expires the API returns an error and svelte does step 1 again.  
