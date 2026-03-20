@@ -14,6 +14,11 @@ As a user of the mobile app I want to log in via google and get access to the ad
 
 
 # Technical login Flow
+
+> [!NOTE] 
+> Make sure you add a user to the database for testing.
+>
+
 1. Svelte does api calls to google (client side)
 2. Svelte sends jwt token from google to api
 3. API validates JWT token via google api and returns an api key
