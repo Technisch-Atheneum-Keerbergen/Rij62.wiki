@@ -21,4 +21,5 @@ Lastly we have the "secondary" variant, this shouldn't be used that often but ca
 Some components like buttons but also cards and badges can be and should be used, updating them is not recommended as it might break other UI.
 You can find examples of these components in: /admin/components you can view it in a web-browser and see the implementation there.
 
-Good luck!
+Have fun!
+
