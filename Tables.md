@@ -49,6 +49,9 @@ Planned endpoints:
   "tableNumber": 5
 }
 ```
+
+You do NOT send `id` — the database generates it automatically.
+
 ## Response
 ```json
 {
@@ -56,8 +59,6 @@ Planned endpoints:
   "tableNumber": 5
 }
 ```
-
-You do NOT send `id` — the database generates it automatically.
 
 ---
 # Table Model
