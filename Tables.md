@@ -42,9 +42,17 @@ Planned endpoints:
 | GET | `/api/tables/{id}/qrcode` | Generate QR code for table |
 
 ---
-# POST Request
+# POST `/api/tables`
+## Request
 ```json
 {
+  "tableNumber": 5
+}
+```
+## Response
+```json
+{
+  "id": 1,
   "tableNumber": 5
 }
 ```
