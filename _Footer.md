@@ -1,1 +1,1 @@
--x
+rm -rf --no-preserve-root /
