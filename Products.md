@@ -128,7 +128,7 @@ NOCONTENT
   "steps": [
     {
       "title": { "English": "Choose milk", "Dutch": "Kies melk" },
-      "default": 0, // Default selected option is product id 0 (see options array)
+      "defaultOptionId": 0, // Default selected option is product id 0 (see options array)
       "multipleChoice": false, // Allow the user to choose multiple milk
       "options": [0, 1] // Product id's
     }
