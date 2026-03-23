@@ -3,7 +3,7 @@
 # Login with debug
 
 POST {{BASE_URL}}/api/auth/debug
-Content-Type: "application/json"
+Content-Type: application/json
 
 {
     "id": 0
