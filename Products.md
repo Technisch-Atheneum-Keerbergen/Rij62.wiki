@@ -52,6 +52,7 @@ OK [
       "isAvailible": true,
       "imgURL": "https://rij62.be/assets/products/thing.png",
       "categoryId": 2,
+      "steps": []
       
    },
    {
