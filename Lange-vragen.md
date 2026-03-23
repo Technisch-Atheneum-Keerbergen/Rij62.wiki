@@ -2,3 +2,4 @@
 - Stock is een slecht idee
 - Hoe gaat de btw werken
 - Hoe gaan de schermen werken ivm order completion
+- Hoe zien opties er uit?
