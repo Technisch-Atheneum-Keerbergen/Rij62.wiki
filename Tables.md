@@ -29,8 +29,6 @@ As a user I want to know that I cannot scan a random code on a table.
 
 # API
 
-⚠ **No controller implemented yet**
-
 The API for managing tables will allow administrators to manage tables and generate QR codes.
 
 Planned endpoints:
@@ -44,7 +42,16 @@ Planned endpoints:
 | GET | `/api/tables/{id}/qrcode` | Generate QR code for table |
 
 ---
+# POST Request
+```json
+{
+  "tableNumber": 5
+}
+```
 
+You do NOT send `id` — the database generates it automatically.
+
+---
 # Table Model
 
 The `Table` model represents a physical table in the bar.
