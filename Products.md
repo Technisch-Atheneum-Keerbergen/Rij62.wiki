@@ -39,36 +39,6 @@ As an admin I want to see all products, including unavailable ones.
 As an admin I want to be able to show a different menu on weekdays.
 
 # API
-```http
-### Create a product
-
-POST {{BASE_URL}}/api/product HTTP/1.1
-Authorization: Bearer {{TOKEN}}
-
-{
-  "btw": 20,
-  "categoryId": 0,
-  "description": {
-    "Dutch": "Het beste eten",
-    "English": "The best food"
-  },
-  "imgURL": "https://rij62.be/assets/products/bestfood.png",
-  "isAvailable": true,
-  "price": 1,
-  "stock": 1,
-  "title": {
-    "Dutch": "Eten",
-    "English": "Food"
-  }
-}
-
-```
-```http
-OK
-
-<created product id>
-```
-
 
 ### `GET /product`
 
@@ -144,27 +114,33 @@ Replace the product with `id` with the one given in the body
 NOCONTENT
 ```
 
-## `POST /product`
+## Create a product
+```http
+POST {{BASE_URL}}/api/product HTTP/1.1
+Authorization: Bearer {{TOKEN}}
 
-```json
 {
-  "title": { "English": "The best food", "Dutch": "Het beste eten" },
-  "price": 1,
   "btw": 20,
-  "stock": 1,
-  "isAvailible": true,
+  "categoryId": 0,
+  "description": {
+    "Dutch": "Het beste eten",
+    "English": "The best food"
+  },
   "imgURL": "https://rij62.be/assets/products/bestfood.png",
-  "categoryId": 0
-  // If you want to add steps see POST /product/{id}/step
+  "isAvailable": true,
+  "price": 1,
+  "stock": 1,
+  "title": {
+    "Dutch": "Eten",
+    "English": "Food"
+  }
 }
-```
-
-Creates a new product and returns the Id of the created product.
-
-### response
 
 ```
-OK 29
+```http
+OK
+
+<id of created product>
 ```
 
 ## `POST /product/{id}/step`
