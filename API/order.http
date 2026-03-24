@@ -1,0 +1,51 @@
+### Import base
+
+run base.http
+
+
+### Create an order
+
+POST {{BASE_URL}}/api/order HTTP/1.1
+Content-Type: application/json
+
+{
+  "items": [
+    {
+      "choices": [],
+      "productId": 7
+    },
+    {
+      "choices": [
+        6,
+        7
+      ],
+      "productId": 5
+    }
+  ],
+  "pickupTime": 0,
+  "tableNumber": 0
+}
+
+
+### Get order
+
+# @prompt id
+
+GET {{BASE_URL}}/api/order/{{id}} HTTP/1.1
+Authorization: Bearer {{debuglogin.response.body.$.token}}
+
+
+### Get order status
+
+# @prompt id
+
+GET {{BASE_URL}}/api/order/{{id}}/status HTTP/1.1
+
+
+### Update order status
+
+# @prompt id
+
+PUT {{BASE_URL}}/api/order/{{id}}/status HTTP/1.1
+
+"Ready"

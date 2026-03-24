@@ -23,85 +23,101 @@ As a user I want to see the status of my order
 - `Ready` Work on the order has finished. The order is ready to be picked up
 - `PickedUp` The order has been picked up by the user
 
-## `POST /order`
+## Create an order
 
-Create a new order and returns the order id
+```http
+POST {{BASE_URL}}/api/order HTTP/1.1
+Content-Type: application/json
+
+{
+  "items": [
+    {
+      "choices": [],
+      "productId": 7
+    },
+    {
+      "choices": [ // For this order the user chose product id 6 and 7 in a product step.
+        6,
+        7
+      ],
+      "productId": 5
+    }
+  ],
+  "pickupTime": 0, // unix timestamp seconds
+  "tableNumber": 0
+}
+```
+
+```
+<order id>
+```
+
+## Get order
+
+Get an order (requires admin normal users should only be able to query the status of the order)
+
+```http
+GET {{BASE_URL}}/api/order/{{id}} HTTP/1.1
+Authorization: Bearer {{debuglogin.response.body.$.token}}
+```
 
 ```json
 {
-  "tableNumber": 2,
-  "pickupTime": 3048038075, // unix timestamp seconds
+  "id": 4,
+  "tableNumber": 0, // unix timestamp seconds
+  "createdTime": 1774381773, // unix timestamp seconds
+  "pickupTime": 0,
+  "status": "Ready",
   "items": [
-    { "ProductId": 0, "steps": [] },
-    { "ProductId": 2, "steps": [] },
     {
-      "ProductId": 3,
-      "steps": [
-        { "choices": [0, 2, 4] } // In step 1 the user has chosen product with id 0, 2 and 4
-      ]
+      "id": 5, // id of the order item (not the same as the product id)
+      "title": {
+        "English": "Food",
+        "Dutch": "Eten"
+      },
+      "description": {
+        "English": "The best food",
+        "Dutch": "Het beste eten"
+      },
+      "price": 1,
+      "btw": 20,
+      "choices": []
+    },
+    {
+      "id": 6,
+      "title": {
+        "English": "Food",
+        "Dutch": "Eten"
+      },
+      "description": {
+        "English": "Not the best food",
+        "Dutch": "Niet het beste eten"
+      },
+      "price": 10,
+      "btw": 10,
+      "choices": [6, 7] // The user chose product id 6 and 7 in the product steps
     }
   ]
 }
 ```
 
-## Response
+## Get order status
 
+This is accessible by everyone so the clients can poll their order status.
+
+```http
+GET {{BASE_URL}}/api/order/{{id}}/status HTTP/1.1
 ```
-OK 3
-```
-
-## `GET /order/<id>`
-
-Get an order (requires admin normal users should only be able to query the status of the order)
-
-## Response
-
-```json
-OK {
- "id": 9,
- "createdTime": 3800498304, // unix timestamp seconds
- "pickupTime": 38043087403, // unix timestamp seconds
- "tableNumber": 2,
- "status": "InProgress"
- "items": [
-   {
-      "id": 930, // IMPORTANT: not the same as product id
-      "price": 3,
-      "btw": 2,
-      "title": { "English": "Chicken", "Dutch": "Kip"},
-      "description": { "English": "The best chicken", "Dutch": "De beste kip" },
-   },
-   {
-      "id": 930, // IMPORTANT: not the same as product id
-      "price": 100,
-      "btw": 3,
-      "title": { "English": "Cappuccino", "Dutch": "Cappuccino"},
-      "description": { "English": "A type of coffee", "Dutch": "Een soort coffie" },
-   }
-  ]
-}
-```
-
-## `GET /order/<id>/status`
-
-Get the status of an order
-
-## Response
-
-```json
-OK "Ready"
-```
-
-## `PUT /order/<id>/status`
-
-Set the status of an order
 
 ```json
 "Ready"
 ```
 
-## Response
+## Update order status
 
-```
-OK
+```http
+PUT {{BASE_URL}}/api/order/{{id}}/status HTTP/1.1
+Authorization: Bearer {{debuglogin.response.body.$.token}}
+
+"Ready"
 ```
