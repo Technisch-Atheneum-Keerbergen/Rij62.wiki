@@ -39,6 +39,36 @@ As an admin I want to see all products, including unavailable ones.
 As an admin I want to be able to show a different menu on weekdays.
 
 # API
+```http
+### Create a product
+
+POST {{BASE_URL}}/api/product HTTP/1.1
+Authorization: Bearer {{TOKEN}}
+
+{
+  "btw": 20,
+  "categoryId": 0,
+  "description": {
+    "Dutch": "Het beste eten",
+    "English": "The best food"
+  },
+  "imgURL": "https://rij62.be/assets/products/bestfood.png",
+  "isAvailable": true,
+  "price": 1,
+  "stock": 1,
+  "title": {
+    "Dutch": "Eten",
+    "English": "Food"
+  }
+}
+
+```
+```http
+OK
+
+<created product id>
+```
+
 
 ### `GET /product`
 
