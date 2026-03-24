@@ -124,15 +124,8 @@ NOCONTENT
   "stock": 1,
   "isAvailible": true,
   "imgURL": "https://rij62.be/assets/products/bestfood.png",
-  "categoryId": 0,
-  "steps": [
-    {
-      "title": { "English": "Choose milk", "Dutch": "Kies melk" },
-      "defaultOptionId": 0, // Default selected option is product id 0 (see options array)
-      "multipleChoice": false, // Allow the user to choose multiple milk
-      "options": [0, 1] // Product id's
-    }
-  ]
+  "categoryId": 0
+  // If you want to add steps see POST /product/{id}/step
 }
 ```
 
@@ -143,6 +136,34 @@ Creates a new product and returns the Id of the created product.
 ```
 OK 29
 ```
+
+## `POST /product/{id}/step`
+
+```json
+{
+  "title": { "English": "Choose milk", "Dutch": "Kies melk" },
+  "defaultOptionId": 0, // Default selected option is product id 0 (see options array)
+  "multipleChoice": false, // Allow the user to choose multiple milk
+  "options": [0, 1] // Product id's
+}
+```
+
+Creates a new product step on the product with {id}. Returns the id of the created step
+
+### response
+```
+OK 1
+```
+
+## `DELETE /product/{id}/step/{stepId}`
+
+Deletes a step
+
+### response
+```
+OK
+```
+
 
 ## `DELETE /product/{id}`
 
