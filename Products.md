@@ -40,55 +40,107 @@ As an admin I want to be able to show a different menu on weekdays.
 
 # API
 
-### `GET /product`
+## Get all Products
 
-Get all the products
-
-### response
-
-```json
-OK [
-   {
-      "id": 0,
-      "title": { "English": "Thing", "Dutch": "Ding" },
-      "price": 802473,
-      "btw": 5,
-      "stock": 5,
-      "isAvailible": true,
-      "imgURL": "https://rij62.be/assets/products/thing.png",
-      "categoryId": 2,
-      "steps": []
-
-   },
-   {
-      "id": 2,
-      "title": { "English": "The best food", "Dutch": "Het beste eten" },
-      "price": 1,
-      "stock": 1,
-      "isAvailible": true,
-      "imgURL": "https://rij62.be/assets/products/bestfood.png",
-      "categoryId": 0,
-      "steps":[]
-   }
-]
+```http
+GET {{BASE_URL}}/api/product
 ```
 
-## `GET /product/{id}`
+```json
+{
+  "id": 7,
+  "title": {
+    "English": "Food",
+    "Dutch": "Eten"
+  },
+  "description": {
+    "English": "The best food",
+    "Dutch": "Het beste eten"
+  },
+  "price": 1,
+  "btw": 20,
+  "stock": 1,
+  "isAvailable": true,
+  "imgURL": "https://rij62.be/assets/products/bestfood.png",
+  "categoryId": 1,
+  "steps": []
+}
+```
 
-### response
+## Get product
+
+Get a product by id
+
+```http
+GET {{BASE_URL}}/api/product/{{id}}
+```
 
 ```json
-OK
 {
-      "id": 2,
-      "title": { "English": "The best food", "Dutch": "Het beste eten" },
-      "price": 1,
-      "stock": 1,
-      "isAvailible": true,
-      "imgURL": "https://rij62.be/assets/products/bestfood.png",
-      "categoryId": 0,
-      "steps":[]
-
+  "id": 5,
+  "title": {
+    "English": "Food",
+    "Dutch": "Eten"
+  },
+  "description": {
+    "English": "Not the best food",
+    "Dutch": "Niet het beste eten"
+  },
+  "price": 10,
+  "btw": 10,
+  "stock": 3,
+  "isAvailable": false,
+  "imgURL": "strawberies",
+  "categoryId": 0,
+  "steps": [
+    {
+      "id": 6,
+      "title": {
+        "English": "Choose a type of milk",
+        "Dutch": "Kies een soort melk"
+      },
+      "multipleChoice": false,
+      "defaultOptionId": null,
+      "options": [
+        {
+          "id": 7,
+          "title": {
+            "English": "Lactose free milk",
+            "Dutch": "Lactose vrije melk"
+          },
+          "description": {
+            "English": "You know",
+            "Dutch": "Je weet wel"
+          },
+          "price": 1,
+          "btw": 20,
+          "stock": 1,
+          "isAvailable": true,
+          "imgURL": "MILK.png",
+          "categoryId": 1,
+          "steps": []
+        },
+        {
+          "id": 6,
+          "title": {
+            "English": "Normal milk",
+            "Dutch": "Normale melk"
+          },
+          "description": {
+            "English": "milk",
+            "Dutch": "melk"
+          },
+          "price": 10,
+          "btw": 10,
+          "stock": 3,
+          "isAvailable": false,
+          "imgURL": "MILK.png",
+          "categoryId": 0,
+          "steps": []
+        }
+      ]
+    }
+  ]
 }
 ```
 
@@ -157,6 +209,7 @@ OK
 Creates a new product step on the product with {id}. Returns the id of the created step
 
 ### response
+
 ```
 OK 1
 ```
@@ -166,10 +219,10 @@ OK 1
 Deletes a step
 
 ### response
+
 ```
 OK
 ```
-
 
 ## `DELETE /product/{id}`
 

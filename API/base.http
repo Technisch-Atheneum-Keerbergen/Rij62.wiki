@@ -1,0 +1,16 @@
+### 
+
+@BASE_URL = http://localhost:5148
+
+
+### debuglogin
+
+POST {{BASE_URL}}/api/auth/debug HTTP/1.1
+Content-Type: application/json
+
+{
+  "id": 0
+}
+
+
+### 
