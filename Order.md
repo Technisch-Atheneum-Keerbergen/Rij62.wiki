@@ -12,6 +12,8 @@ As a user I want to cancel an order that is not in progress.
 
 As a user I want to create an order after I have payed.
 
+As a user I want to make another order
+
 As a user I want to see the status of my order
 
 # API
