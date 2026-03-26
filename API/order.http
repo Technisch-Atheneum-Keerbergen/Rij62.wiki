@@ -20,14 +20,7 @@ Content-Type: application/json
   "items": [
     {
       "choices": [],
-      "productId": 7
-    },
-    {
-      "choices": [
-        6,
-        7
-      ],
-      "productId": 5
+      "productId": 1
     }
   ],
   "pickupTime": 0,
@@ -43,7 +36,7 @@ GET {{BASE_URL}}/api/order/{{id}} HTTP/1.1
 Authorization: Bearer {{debuglogin.response.body.$.token}}
 
 
-### Get order status
+### Get order statuses
 
 # @prompt id
 
@@ -53,7 +46,10 @@ GET {{BASE_URL}}/api/order/{{id}}/status HTTP/1.1
 ### Update order status
 
 # @prompt id
+# @prompt orderItemId
 
-PUT {{BASE_URL}}/api/order/{{id}}/status HTTP/1.1
+PUT {{BASE_URL}}/api/order/{{id}}/status/{{orderItemId}} HTTP/1.1
+Authorization: Bearer {{debuglogin.response.body.$.token}}
+Content-Type: application/json
 
 "Ready"

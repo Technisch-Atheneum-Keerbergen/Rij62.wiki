@@ -16,6 +16,10 @@ As a user I want to see the status of my order
 
 # API
 
+> ![NOTE] Screen API
+> When the screen api is made. There should probably be an endpoint added to get all the orders based on a filter
+>
+
 ## Order status
 
 - `Pending` The order has just been placed
@@ -101,23 +105,30 @@ Authorization: Bearer {{debuglogin.response.body.$.token}}
 }
 ```
 
-## Get order status
+## Get statuses of all the order items of an order
 
-This is accessible by everyone so the clients can poll their order status.
+> ![NOTE] 
+> This is accessible by everyone so the clients can poll their order status.
 
 ```http
 GET {{BASE_URL}}/api/order/{{id}}/status HTTP/1.1
 ```
 
 ```json
-"Ready"
+[
+  {
+    "orderItemId": 1,
+    "status": "Ready"
+  }
+]
 ```
 
-## Update order status
+## Update status of an orderItem
 
 ```http
-PUT {{BASE_URL}}/api/order/{{id}}/status HTTP/1.1
+PUT {{BASE_URL}}/api/order/{{id}}/status/{{orderItemId}} HTTP/1.1
 Authorization: Bearer {{debuglogin.response.body.$.token}}
+Content-Type: application/json
 
 "Ready"
 ```
