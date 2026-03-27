@@ -7,7 +7,7 @@ POST {{BASE_URL}}/api/auth/debug HTTP/1.1
 Content-Type: application/json
 
 {
-  "id": 0
+  "id": 1
 }
 
 
@@ -19,8 +19,8 @@ Content-Type: application/json
 {
   "items": [
     {
-      "choices": [],
-      "productId": 1
+      "choices": [23],
+      "productId": 5
     }
   ],
   "pickupTime": 0,
