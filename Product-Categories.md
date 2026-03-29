@@ -119,8 +119,10 @@ Content-Type: application/json
 
 ## Delete category
 
+Deletes the category with id `id` and moves all of its products to the category with id `destId`
+
 ```http
-DELETE {{BASE_URL}}/api/category/{{id}} HTTP/1.1
+DELETE {{BASE_URL}}/api/category/{{id}}?moveProducts={{destId}} HTTP/1.1
 Authorization: Bearer {{debuglogin.response.body.$.token}}
 ```
 
