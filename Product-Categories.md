@@ -1,67 +1,135 @@
-
-
 # API
 
-### `GET /category`
-Get all the product categories
-### response
+API for categories and root categories
+
+## Get all categories
+
+```http
+GET {{BASE_URL}}/api/category HTTP/1.1
 ```
-OK [
-   {
-      "id": 0,
-      "name": { "English": "Cars", "Dutch": "Auto's" },
-      "screenId": null,      
-   },
-   {
-      "id": 1,
-      "name": { "English": "Spicy", "Dutch": "Pikant" },
-      "screenId": null,      
-   },
-   
+
+```json
+[
+  {
+    "id": 1,
+    "name": {
+      "English": "Snacks",
+      "Dutch": "Snacks"
+    },
+    "rootCategory": "Food"
+  },
+  {
+    "id": 2,
+    "name": {
+      "English": "Croques",
+      "Dutch": "Croques"
+    },
+    "rootCategory": "Food"
+  },
+  {
+    "id": 3,
+    "name": {
+      "English": "Koude snacks",
+      "Dutch": "Cold snacks"
+    },
+    "rootCategory": "Food"
+  },
+  {
+    "id": 4,
+    "name": {
+      "English": "Warme snacks",
+      "Dutch": "Warm snacks"
+    },
+    "rootCategory": "Food"
+  },
+  {
+    "id": 5,
+    "name": {
+      "English": "Gerechten",
+      "Dutch": "Dishes"
+    },
+    "rootCategory": "Food"
+  },
+  {
+    "id": 6,
+    "name": {
+      "English": "Suggesties",
+      "Dutch": "Suggestions"
+    },
+    "rootCategory": "Food"
+  }
 ]
 ```
 
-## `GET /category/{id}`
-### response
+## Get category
+
+```http
+GET {{BASE_URL}}/api/category/{{id}} HTTP/1.1
 ```
-OK
+
+```json
 {
-      "id": 1,
-      "name": { "English": "Spicy", "Dutch": "Pikant" },
-      "screenId": null,      
+  "id": 2,
+  "name": {
+    "English": "Croques",
+    "Dutch": "Croques"
+  },
+  "rootCategory": "Food"
 }
 ```
 
+## Update category
 
-## `PUT /category/{id}`
-```
+```http
+PUT {{BASE_URL}}/api/category/{{id}} HTTP/1.1
+Authorization: Bearer {{debuglogin.response.body.$.token}}
+Content-Type: application/json
+
 {
-      "name": { "English": "Spicy", "Dutch": "Pikant" },
-      "screenId": 3,      
+  "name": {
+    "Dutch": "Dingen",
+    "English": "Things"
+  },
+  "rootCategory": "Food"
 }
 ```
-Replace the product category with `id` with the one given in the body
-### response
-```
-NOCONTENT
-```
 
-## `POST /category`
-```
-{
-      "name": { "English": "Spicy", "Dutch": "Pikant" },
-      "screenId": 3,      
-}
-```
+## Create category
+
 Creates a new product category and returns the Id of the created product category.
-### response
-```
-OK 29
+
+```http
+
+POST {{BASE_URL}}/api/category HTTP/1.1
+Authorization: Bearer {{debuglogin.response.body.$.token}}
+Content-Type: application/json
+
+{
+  "name": {
+    "Dutch": "Dingen",
+    "English": "Things"
+  },
+  "rootCategory": "Food"
+}
 ```
 
-## `DELETE /product/{id}`
-Delete the product category with id
-### response
 ```
-OK
+<category id>
+```
+
+## Delete category
+
+```http
+DELETE {{BASE_URL}}/api/category/{{id}} HTTP/1.1
+Authorization: Bearer {{debuglogin.response.body.$.token}}
+```
+
+## Get all root categories
+
+```http
+GET {{BASE_URL}}/api/category/root HTTP/1.1
+```
+
+```json
+["Food", "Drinks", "Shop"]
 ```
